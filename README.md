@@ -1,20 +1,25 @@
-**Levantar servidor nativo:** 1 min.
-Ve a la terminal de PowerShell que ya tienes abierta en VS Code (donde ejecutaste los comandos de `git switch`). Asegúrate de estar en la ruta `...\practicas>` y ejecuta **uno** de estos comandos para iniciar un servidor en el puerto 8080:
+# T2 Proyecto: Currículum vitae digital
 
-Con Python:
+**Objetivo:** desarrollar un sitio web estático que presente su perfil académico y profesional.
+Tecnologías: HTML5 y CSS3.
+Estructura: mínimo 5 páginas HTML interconectadas.
+Menú de navegación: presente en todas las páginas.
 
-```bash
-python -m http.server 8080
+- **Diseño:** CSS propio, coherencia visual, tipografía legible y diseño adaptable a dispositivos móviles.
+Requisitos: enlaces funcionales, imágenes optimizadas y contenido organizado.
+Entrega: carpeta del proyecto con todos los archivos HTML, CSS y recursos utilizados, comprimido.
+Evaluación: estructura HTML, diseño CSS, navegación, contenido, creatividad y funcionamiento.
 
-```
+## Contenido mínimo:
 
-O con Node.js:
+1. **Inicio:** presentación personal y fotografía profesional.
 
-```bash
-npx http-server -p 8080
+2. **Sobre mí:** perfil, intereses y objetivos profesionales.
 
-```
+3. **Formación académica:** escolaridad, cursos y certificaciones.
 
+4. **Logros y habilidades:** reconocimientos, competencias técnicas e idiomas.
 
-**Verificar en el navegador:** 1 min.
-Abre tu navegador y entra manualmente a `http://localhost:8080/index.html`. Para comprobar que funcionó, deberías ver el texto "Hola, soy un estudiante de programación." sin que la página se quede cargando en blanco.
+5. **Portafolio:** proyectos de programación, prácticas o trabajos académicos.
+
+- **Nota:** utilizar información real para mantener una presentación profesional. No es necesario publicar datos personales sensibles en Internet.

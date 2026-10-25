@@ -1,0 +1,439 @@
+/*
+    PALETA
+    Fondo general:     #111315
+    Tarjetas y paneles: #2A2D30
+    Bordes:            #4A4F55
+    Texto secundario:  #B8BDC3
+    Texto principal:   #F4F5F7
+*/
+
+/* El ancho de cada caja incluye su padding y su borde. */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Apariencia general del sitio. */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+
+    color: #F4F5F7;
+    background-color: #111315;
+}
+
+/* Limita el ancho y centra el contenido. */
+.contenedor {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.marca {
+    margin: 0 0 16px;
+    font-weight: bold;
+}
+
+/* Menú de navegación. */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu a {
+    display: block;
+    padding: 8px 14px;
+
+    color: #F4F5F7;
+    background-color: #2A2D30;
+    border: 1px solid #4A4F55;
+    border-radius: 24px;
+
+    text-decoration: none;
+}
+
+.menu a:hover {
+    border-color: #B8BDC3;
+}
+
+/* Señala la página que estamos visitando. */
+.menu a[aria-current="page"] {
+    color: #2A2D30;
+    background-color: #B8BDC3;
+}
+
+/* Resalta los enlaces al navegar con teclado. */
+a:focus-visible {
+    outline: 3px solid #B8BDC3;
+    outline-offset: 3px;
+}
+
+/* Presentación de Inicio. */
+.introduccion {
+    margin-bottom: 40px;
+}
+
+.etiqueta {
+    color: #B8BDC3;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 2.25rem;
+    line-height: 1.2;
+}
+
+/* Tarjetas de las vistas previas. */
+.rejilla-vistas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.tarjeta {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+
+    background-color: #2A2D30;
+    border: 1px solid #4A4F55;
+    border-radius: 16px;
+}
+
+.tarjeta:hover {
+    border-color: #B8BDC3;
+}
+
+.contenido-tarjeta {
+    padding: 16px;
+}
+
+.contenido-tarjeta h3 {
+    margin: 0 0 8px;
+}
+
+.contenido-tarjeta p {
+    margin: 0;
+    color: #B8BDC3;
+}
+
+.contenido-tarjeta a {
+    color: #F4F5F7;
+    text-decoration: none;
+}
+
+/* Extiende el área del enlace para cubrir la tarjeta. */
+.contenido-tarjeta a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+}
+
+.contenido-tarjeta a:focus-visible::after {
+    outline: 3px solid #B8BDC3;
+    outline-offset: -3px;
+}
+
+/* Ventana de la página incrustada. */
+.miniatura {
+    height: 180px;
+    overflow: hidden;
+
+    background-color: #111315;
+    border-bottom: 1px solid #4A4F55;
+}
+
+/* La página se dibuja grande y se reduce al 25 %. */
+.miniatura iframe {
+    display: block;
+    width: 400%;
+    height: 720px;
+    border: 0;
+
+    transform: scale(0.25);
+    transform-origin: top left;
+    pointer-events: none;
+}
+
+/* Panel reutilizable para el contenido. */
+.panel {
+    padding: 24px;
+
+    background-color: #2A2D30;
+    border: 1px solid #4A4F55;
+    border-radius: 16px;
+}
+
+/* Espacios y textos compartidos. */
+.cabecera-pagina {
+    margin-bottom: 32px;
+}
+
+.bloque {
+    margin-bottom: 32px;
+}
+
+.texto-secundario {
+    color: #B8BDC3;
+}
+
+/* Distribución de cursos y proyectos. */
+.rejilla-cursos,
+.rejilla-proyectos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+/* Tarjetas de cursos y certificaciones. */
+.tarjeta-curso {
+    min-width: 0;
+    overflow: hidden;
+
+    background-color: #2A2D30;
+    border: 1px solid #4A4F55;
+    border-radius: 16px;
+}
+
+.contenido-curso {
+    padding: 20px;
+}
+
+.contenido-curso h3 {
+    margin-top: 0;
+}
+
+/* Espacio provisional para imágenes pendientes. */
+.imagen-pendiente {
+    display: grid;
+    place-items: center;
+
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    padding: 16px;
+
+    color: #B8BDC3;
+    background-color: #111315;
+    border: 1px dashed #4A4F55;
+
+    text-align: center;
+}
+
+/* Miniaturas de cursos y certificados. */
+.imagen-curso {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    padding: 12px;
+
+    object-fit: contain;
+    background-color: #2A2D30;
+}
+
+/* Distribución de la página de habilidades. */
+.distribucion-habilidades {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+/* Cuadrícula de tecnologías. */
+.lista-tecnologias {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+
+    margin: 0 0 32px;
+    padding: 0;
+    list-style: none;
+}
+
+.tecnologia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    padding: 12px;
+    border: 1px solid #4A4F55;
+    border-radius: 12px;
+
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+/* Siglas provisionales de las tecnologías. */
+.icono-tecnologia {
+    display: grid;
+    place-items: center;
+
+    width: 48px;
+    height: 48px;
+
+    color: #F4F5F7;
+    background-color: #111315;
+    border-radius: 12px;
+
+    font-weight: bold;
+}
+
+/* Logos de las tecnologías. */
+.tecnologia img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+/* Etiquetas para habilidades y tecnologías. */
+.lista-etiquetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.lista-etiquetas li {
+    padding: 6px 12px;
+
+    color: #B8BDC3;
+    background-color: #111315;
+    border: 1px solid #4A4F55;
+    border-radius: 24px;
+}
+
+/* Tarjetas del portafolio. */
+.proyecto {
+    min-width: 0;
+    padding: 24px;
+
+    background-color: #2A2D30;
+    border: 1px solid #4A4F55;
+    border-radius: 16px;
+}
+
+.proyecto h2 {
+    margin-top: 0;
+    font-size: 1.4rem;
+}
+
+/* Galería horizontal de capturas. */
+.galeria {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+
+    padding-bottom: 8px;
+    border-radius: 12px;
+}
+
+.galeria figure {
+    flex: 0 0 100%;
+    min-width: 0;
+    margin: 0;
+
+    scroll-snap-align: start;
+}
+
+.galeria img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+
+    object-fit: contain;
+    background-color: #111315;
+}
+
+.galeria figcaption {
+    padding: 8px;
+
+    color: #B8BDC3;
+    font-size: 0.9rem;
+}
+
+.galeria:focus-visible {
+    outline: 3px solid #B8BDC3;
+    outline-offset: 3px;
+}
+
+/* Números para elegir una captura. */
+.controles-galeria {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+
+    margin-top: 12px;
+}
+
+.controles-galeria a {
+    padding: 6px 14px;
+
+    color: #F4F5F7;
+    background-color: #111315;
+    border: 1px solid #4A4F55;
+    border-radius: 8px;
+
+    text-decoration: none;
+}
+
+.controles-galeria a:hover {
+    border-color: #B8BDC3;
+}
+
+
+.enlace-boton {
+    display: inline-block;
+    padding: 10px 16px;
+
+    color: #2A2D30;
+    background-color: #B8BDC3;
+    border-radius: 10px;
+
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Pantallas de 640 px. */
+@media (min-width: 640px) {
+    .rejilla-vistas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .lista-tecnologias {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .rejilla-cursos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Pantallas de 900 px. */
+@media (min-width: 900px) {
+    .distribucion-habilidades,
+    .rejilla-proyectos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Pantallas de 1000 px. */
+@media (min-width: 1000px) {
+    .rejilla-vistas {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .rejilla-cursos {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
