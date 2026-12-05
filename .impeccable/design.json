@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T01:18:35Z",
+  "title": "Design System: CV de Víctor Hernández",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Azul claro"
+      },
+      "background": {
+        "role": "neutral",
+        "displayName": "Carbón"
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Superficie oscura"
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Texto claro"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Gris de lectura"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Línea fría"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Nombre",
+        "purpose": "Nombre del autor en la presentación."
+      },
+      "headline": {
+        "displayName": "Sección",
+        "purpose": "Títulos principales de sección."
+      },
+      "title": {
+        "displayName": "Título interno",
+        "purpose": "Base de h3, con variaciones locales documentadas."
+      },
+      "body": {
+        "displayName": "Lectura",
+        "purpose": "Texto principal y descripciones."
+      },
+      "label": {
+        "displayName": "Acción",
+        "purpose": "Texto de los botones principales."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "respuesta-de-estado",
+        "value": "160ms ease",
+        "purpose": "Color y borde de navegación y botones; opacidad del aviso de ampliación; giro del signo de certificados. Se desactiva con prefers-reduced-motion: reduce."
+      },
+      {
+        "name": "desplazamiento",
+        "value": "smooth",
+        "purpose": "Navegación entre anclas; cambia a auto cuando se solicita movimiento reducido."
+      },
+      {
+        "name": "avance-de-capturas",
+        "value": "6000ms",
+        "purpose": "Cambio automático discreto de capturas visibles. Se pausa con cursor, foco, pestaña oculta o galería fuera de pantalla; incluye pausa/reproducción y comienza desactivado si se prefiere movimiento reducido."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "ajuste-intermedio-max",
+        "value": "1050px"
+      },
+      {
+        "name": "movil-max",
+        "value": "759px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Acción principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Enlace principal para proyectos o contacto.",
+      "html": "<a class=\"ds-primary\" href=\"#proyectos\">Ver mis proyectos</a>",
+      "css": ".ds-primary { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:48px; padding:12px 21px; border:1px solid transparent; border-radius:10px; background:var(--accent); color:#111c2d; font:700 .9rem/1.75 Manrope,sans-serif; text-decoration:none; transition:background-color 160ms ease,border-color 160ms ease; } .ds-primary:hover { background:#c3d9ff; } .ds-primary:focus-visible { outline:3px solid var(--accent); outline-offset:5px; } @media(prefers-reduced-motion:reduce) { .ds-primary { transition:none; } }"
+    },
+    {
+      "name": "Acción secundaria",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Enlace complementario con borde visible.",
+      "html": "<a class=\"ds-secondary\" href=\"#contacto\">Ver GitHub</a>",
+      "css": ".ds-secondary { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:48px; padding:12px 21px; border:1px solid #556173; border-radius:10px; background:transparent; color:var(--text); font:700 .9rem/1.75 Manrope,sans-serif; text-decoration:none; transition:background-color 160ms ease,border-color 160ms ease; } .ds-secondary:hover { background:#252c35; border-color:var(--accent); } .ds-secondary:focus-visible { outline:3px solid var(--accent); outline-offset:5px; } @media(prefers-reduced-motion:reduce) { .ds-secondary { transition:none; } }"
+    },
+    {
+      "name": "Enlace de texto",
+      "kind": "button",
+      "refersTo": "text-link",
+      "description": "Acción ligera dentro del contenido.",
+      "html": "<a class=\"ds-link\" href=\"#formacion\">Ver certificado<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 3h7v7M21 3 10 14\"/><path d=\"M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5\"/></svg></a>",
+      "css": ".ds-link { display:inline-flex; align-items:center; gap:9px; padding:5px 0; background:none; border:0; color:var(--accent); font:600 .85rem/1.75 Manrope,sans-serif; text-decoration:none; text-underline-offset:.25em; } .ds-link:hover { text-decoration:underline; } .ds-link:focus-visible { outline:3px solid var(--accent); outline-offset:5px; }"
+    },
+    {
+      "name": "Navegación por secciones",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Estado de navegación visible; el menú real añade apertura móvil y seguimiento de sección.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Navegación principal\"><a href=\"#experiencia\" aria-current=\"location\">Experiencia</a><a href=\"#proyectos\">Proyectos</a><a href=\"#formacion\">Formación</a></nav>",
+      "css": ".ds-nav { display:flex; align-items:center; gap:26px; background:var(--background); } .ds-nav a { padding:10px 0; border-bottom:2px solid transparent; color:var(--muted); font:600 .86rem/1.75 Manrope,sans-serif; text-decoration:none; transition:color 160ms ease,border-color 160ms ease; } .ds-nav a:hover,.ds-nav a[aria-current] { color:var(--text); border-color:var(--accent); } .ds-nav a:focus-visible { outline:3px solid var(--accent); outline-offset:5px; } @media(max-width:759px) { .ds-nav { flex-direction:column; align-items:stretch; gap:0; padding:12px 20px 22px; border-bottom:1px solid var(--line); } .ds-nav a { min-height:48px; padding:12px 0; font-size:.94rem; } } @media(prefers-reduced-motion:reduce) { .ds-nav a { transition:none; } }"
+    },
+    {
+      "name": "Etiqueta de tecnología",
+      "kind": "chip",
+      "refersTo": "technology-tag",
+      "description": "Etiqueta informativa estática en una lista de tecnologías.",
+      "html": "<ul class=\"ds-technologies\" aria-label=\"Tecnologías\"><li>React</li><li>JavaScript</li><li>CSS</li></ul>",
+      "css": ".ds-technologies { list-style:none; display:flex; flex-wrap:wrap; gap:8px; padding:0; margin:0; } .ds-technologies li { padding:5px 10px; border-radius:5px; background:#252b33; color:#d7e2ef; font:500 .78rem/1.75 Manrope,sans-serif; }"
+    },
+    {
+      "name": "Flecha de galería",
+      "kind": "button",
+      "refersTo": "icon-button",
+      "description": "Control de 40px para avanzar o retroceder una captura.",
+      "html": "<button class=\"ds-icon-button\" type=\"button\" aria-label=\"Captura siguiente\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"/></svg></button>",
+      "css": ".ds-icon-button { display:grid; place-items:center; width:40px; height:40px; border:1px solid var(--line); border-radius:8px; background:none; color:var(--text); cursor:pointer; } .ds-icon-button:hover { border-color:var(--accent); background:var(--surface); } .ds-icon-button:focus-visible { outline:3px solid var(--accent); outline-offset:5px; }"
+    },
+    {
+      "name": "Indicadores de galería",
+      "kind": "custom",
+      "description": "Indicadores seleccionables que se ajustan en varias filas; el avance y la pausa pertenecen al componente React.",
+      "html": "<div class=\"ds-indicators\"><button type=\"button\" aria-pressed=\"true\" aria-label=\"Mostrar primera captura\"><span aria-hidden=\"true\"></span></button><button type=\"button\" aria-pressed=\"false\" aria-label=\"Mostrar segunda captura\"><span aria-hidden=\"true\"></span></button></div>",
+      "css": ".ds-indicators { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; } .ds-indicators button { display:grid; place-items:center; width:24px; height:36px; border:0; border-radius:6px; background:none; cursor:pointer; } .ds-indicators span { width:7px; height:7px; border-radius:50%; background:#6d7887; } .ds-indicators button[aria-pressed=true] span { width:20px; border-radius:5px; background:var(--accent); } .ds-indicators button:focus-visible { outline:3px solid var(--accent); outline-offset:5px; }"
+    },
+    {
+      "name": "Desplegable de certificados",
+      "kind": "custom",
+      "refersTo": "certificate-disclosure",
+      "description": "Desplegable nativo con divisor y signo de apertura.",
+      "html": "<details class=\"ds-certificates\"><summary><span>Cursos y certificaciones</span><span class=\"ds-toggle\" aria-hidden=\"true\"></span></summary><p>Documentos y constancias de formación.</p></details>",
+      "css": ".ds-certificates { border-top:1px solid var(--line); border-bottom:1px solid var(--line); color:var(--text); font-family:Manrope,sans-serif; } .ds-certificates summary { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 0; list-style:none; cursor:pointer; font-size:1rem; font-weight:600; line-height:1.75; } .ds-certificates summary::-webkit-details-marker { display:none; } .ds-certificates summary:focus-visible { outline:3px solid var(--accent); outline-offset:5px; } .ds-toggle { width:18px; height:18px; position:relative; color:var(--accent); } .ds-toggle::before,.ds-toggle::after { content:''; position:absolute; top:8px; left:1px; width:16px; height:2px; background:currentColor; } .ds-toggle::after { transform:rotate(90deg); transition:transform 160ms ease; } .ds-certificates[open] .ds-toggle::after { transform:rotate(0); } .ds-certificates p { border-top:1px solid var(--line); padding:22px 0; margin:0; color:var(--muted); font-size:.84rem; line-height:1.75; } @media(prefers-reduced-motion:reduce) { .ds-toggle::after { transition:none; } }"
+    },
+    {
+      "name": "Acciones de proyecto",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Demo y repositorio disponibles, en una fila que permite varias líneas.",
+      "html": "<div class=\"ds-project-links\"><a class=\"ds-project-link\" href=\"https://explorador-peliculas-series.vercel.app/#/\" target=\"_blank\" rel=\"noopener noreferrer\">Abrir demo<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 3h7v7M21 3 10 14\"/><path d=\"M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5\"/></svg></a><a class=\"ds-project-link\" href=\"https://github.com/ChildishTitan90/explorador-peliculas-series\" target=\"_blank\" rel=\"noopener noreferrer\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 19c-4.3 1.3-4.3-2-6-2m12 5v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.2-1.5 6.2-6.9a5.4 5.4 0 0 0-1.4-3.7A5 5 0 0 0 18.8 1S17.7.7 15 2.4a13 13 0 0 0-7 0C5.3.7 4.2 1 4.2 1a5 5 0 0 0-.1 3.8 5.4 5.4 0 0 0-1.4 3.7c0 5.4 3.2 6.6 6.2 6.9a3.4 3.4 0 0 0-.9 2.7V22\"/></svg>Ver repositorio<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 3h7v7M21 3 10 14\"/><path d=\"M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5\"/></svg></a></div>",
+      "css": ".ds-project-links { display:flex; flex-wrap:wrap; gap:12px 24px; margin-top:22px; } .ds-project-link { display:inline-flex; align-items:center; gap:9px; padding:5px 0; background:none; border:0; color:var(--accent); font:600 .85rem/1.75 Manrope,sans-serif; text-decoration:none; text-underline-offset:.25em; } .ds-project-link svg { flex:0 0 auto; } .ds-project-link:hover { text-decoration:underline; } .ds-project-link:focus-visible { outline:3px solid var(--accent); outline-offset:5px; }"
+    },
+    {
+      "name": "Correo de contacto",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Enlace mailto con dirección larga divisible; en impresión se sustituye por texto del bloque de contacto.",
+      "html": "<a class=\"ds-contact-email\" href=\"mailto:hernandezparedes.victor.progb@gmail.com\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"m3 7 9 6 9-6\"/></svg><span>hernandezparedes.victor.progb@gmail.com</span></a>",
+      "css": ".ds-contact-email { display:inline-flex; align-items:start; gap:9px; margin-top:16px; min-width:0; max-width:100%; padding:5px 0; background:none; border:0; color:var(--accent); font:600 .85rem/1.75 Manrope,sans-serif; text-decoration:none; text-underline-offset:.25em; } .ds-contact-email svg { flex:0 0 auto; margin-top:3px; } .ds-contact-email span { min-width:0; overflow-wrap:anywhere; } .ds-contact-email:hover { text-decoration:underline; } .ds-contact-email:focus-visible { outline:3px solid var(--accent); outline-offset:5px; } @media print { .ds-contact-email { display:none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Perfil técnico en carbón",
+    "overview": "La identidad conserva el fondo oscuro del CV existente. Manrope, texto claro y un único acento azul dan prioridad a la lectura; las capturas originales muestran el trabajo aplicado. La descripción recoge el código terminado, sin proponer una identidad nueva.\n\nEl recorrido es continuo: secciones separadas por líneas finas y espacio, con controles compactos para navegar, examinar capturas y consultar documentos. El sistema utiliza superficies planas y jerarquía tipográfica en lugar de sombras.",
+    "keyCharacteristics": [
+      "Fondo carbón, texto claro y acento azul moderado.",
+      "Manrope local con pesos de 400 a 800.",
+      "Secciones continuas y capturas originales.",
+      "Estados de foco visibles y controles con etiquetas accesibles."
+    ],
+    "rules": [],
+    "dos": [
+      "**Do** conservar Manrope local, la paleta extraída y el contraste entre títulos y texto de apoyo.",
+      "**Do** mantener las capturas originales completas y los documentos aportados con sus fuentes y licencias.",
+      "**Do** comunicar selección y expansión mediante atributos accesibles, además del cambio visual.",
+      "**Do** conservar el foco visible, la adaptación a una columna y la variante de impresión."
+    ],
+    "donts": [
+      "**Don't** convertir las etiquetas de tecnologías en controles sin una función real.",
+      "**Don't** sustituir las capturas de proyectos por imágenes decorativas o generadas.",
+      "**Don't** añadir sombras o una segunda paleta de pantalla a esta extensión del sistema plano existente."
+    ]
+  }
+}

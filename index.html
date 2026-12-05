@@ -1,122 +1,19 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Victor Hernández | Inicio</title>
-    <link rel="stylesheet" href="styles/estilos.css">
-</head>
-
-<body>
-    <header class="contenedor">
-        <p class="marca">Víctor Hernández</p>
-
-        <na aria-label="Navegación principal">
-            <ul class="menu">
-                <li>
-                    <a href="index.html" aria-current="page">Inicio</a>
-                </li>
-                <li>
-                    <a href="sobre_mi.html">Sobre Mí</a>
-                </li>
-                <li>
-                    <a href="formacion_academica.html">Formación</a>
-                </li>
-                <li>
-                    <a href="logros_habilidades.html">Habilidades</a>
-                </li>
-                <li>
-                    <a href="portafolio.html">Portafolio</a>
-                </li>
-            </ul>
-        </na>
-    </header>
-
-    <main class="contenedor">
-        <section class="introducción">
-            <p class="etiqueta">Currículum digital</p>
-
-            <h1>Hola! soy Víctor Antonio Hernández Paredes</h1>
-
-            <p>
-                Estudiante de Ingeniería en Sistemas Computacionales
-                en el Instituto Tecnológico de Morelia.
-            </p>
-        </section>
-
-        <section aria-labelledby="titulo-explorar">
-            <h2 id="titulo-explorar">Conoce mi perfil</h2>
-
-            <div class="rejilla-vistas">
-
-                <article class="tarjeta">
-                    <div class="miniatura" aria-hidden="true">
-                        <iframe src="sobre_mi.html" title="Vista previa de Sobre mí" loading="lazy" tabindex="-1"
-                            sandbox="allow-same-origin" sandbox>
-                        </iframe>
-                    </div>
-
-                    <div class="contenido-tarjeta">
-                        <h3>
-                            <a href="sobre_mi.html">Sobre mí</a>
-                        </h3>
-                        <p>Mi perfil y experiencia.</p>
-                    </div>
-                </article>
-
-                <article class="tarjeta">
-                    <div class="miniatura" aria-hidden="true">
-                        <iframe src="formacion_academica.html" title="Vista previa de Formación académica"
-                            sandbox="allow-same-origin" loading="lazy" tabindex="-1" sandbox>
-                        </iframe>
-                    </div>
-
-                    <div class="contenido-tarjeta">
-                        <h3>
-                            <a href="formacion_academica.html">Formación</a>
-                        </h3>
-                        <p>Estudios, cursos y certificaciones.</p>
-                    </div>
-                </article>
-
-                <article class="tarjeta">
-                    <div class="miniatura" aria-hidden="true">
-                        <iframe src="logros_habilidades.html" title="Vista previa de Logros y habilidades"
-                            sandbox="allow-same-origin" loading="lazy" tabindex="-1" sandbox>
-                        </iframe>
-                    </div>
-
-                    <div class="contenido-tarjeta">
-                        <h3>
-                            <a href="logros_habilidades.html">Habilidades</a>
-                        </h3>
-                        <p>Tecnologías, competencias e idiomas.</p>
-                    </div>
-                </article>
-
-                <article class="tarjeta">
-                    <div class="miniatura" aria-hidden="true">
-                        <iframe src="portafolio.html" title="Vista previa del Portafolio" loading="lazy" tabindex="-1"
-                            sandbox="allow-same-origin" sandbox>
-                        </iframe>
-                    </div>
-
-                    <div class="contenido-tarjeta">
-                        <h3>
-                            <a href="portafolio.html">Portafolio</a>
-                        </h3>
-                        <p>Proyectos y prácticas de programación.</p>
-                    </div>
-                </article>
-
-            </div>
-        </section>
-    </main>
-
-    <footer class="contenedor">
-        <p>Víctor Antonio Hernández Paredes · Currículum digital</p>
-    </footer>
-</body>
-
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111315" />
+    <meta name="description" content="Víctor Hernández, estudiante de Ingeniería en Sistemas Computacionales. Ingeniería de software, proyectos de IA y formación en Samsung Innovation Campus." />
+    <meta property="og:title" content="Víctor Hernández | Ingeniería de software e IA" />
+    <meta property="og:description" content="Conoce mis proyectos de software e inteligencia artificial, mi experiencia profesional y mi formación en Samsung Innovation Campus." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Víctor Hernández | Ingeniería de software e IA</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Activa JavaScript para consultar este currículum. También puedes conocer mi perfil en <a href="https://www.linkedin.com/in/v%C3%ADctor-antonio-hern%C3%A1ndez-paredes-900092292/">LinkedIn</a>.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
